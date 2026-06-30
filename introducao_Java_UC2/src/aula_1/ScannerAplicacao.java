@@ -1,4 +1,4 @@
-package revisao;
+package aula_1;
 import java.util.Scanner; // importando a biblioteca Scanner
 public class ScannerAplicacao {
 	public static void main(String[] args) {

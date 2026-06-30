@@ -1,4 +1,4 @@
-package revisao;
+package aula_1;
 
 public class Variaveis {
 
