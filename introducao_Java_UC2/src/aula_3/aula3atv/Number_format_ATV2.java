@@ -1,4 +1,4 @@
-package aula3atv;
+package aula_3.aula3atv;
 import java.text.NumberFormat;
 // A classe NumberFormat é usada para formatar números de acordo com o padrão local, incluindo moeda, porcentagem e outros formatos numéricos.
 import java.util.Locale;

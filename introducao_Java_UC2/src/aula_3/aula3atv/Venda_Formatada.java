@@ -1,4 +1,4 @@
-package aula3atv;
+package aula_3.aula3atv;
 import java.text.NumberFormat;
 import java.util.Locale;
 import java.util.Scanner;

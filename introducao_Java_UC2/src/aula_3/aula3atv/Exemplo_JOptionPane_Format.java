@@ -1,4 +1,4 @@
-package aula3atv;
+package aula_3.aula3atv;
 
 import javax.swing.JOptionPane;
 

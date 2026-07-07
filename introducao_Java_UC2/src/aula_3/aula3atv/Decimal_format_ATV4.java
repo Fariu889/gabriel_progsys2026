@@ -1,4 +1,4 @@
-package aula3atv;
+package aula_3.aula3atv;
 import java.text.DecimalFormat;
 public class Decimal_format_ATV4 {
 	public static void main(String[] args) {
