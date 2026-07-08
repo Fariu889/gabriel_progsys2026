@@ -47,11 +47,11 @@ public class Desafio8_MenuSimples {
 				System.out.println("Nenhum produto cadastrado.");
 			}else {
 				System.out.println("===== PRODUTOS CADASTRADOS =====");
+				for (int i = 0; i < lista.size();) {
+					System.out.println((i + 1) + " - " + lista.get(i++));
 
-                for (int i = 0; i < lista.size(); i++) {
-                    System.out.println((i + 1) + " - " + lista.get(i));
-                    break;
 			}}
+			break;
 		case 0 :
 			
 			dado.nextLine();

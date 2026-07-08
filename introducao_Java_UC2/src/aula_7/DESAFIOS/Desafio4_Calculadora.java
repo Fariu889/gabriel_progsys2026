@@ -48,7 +48,6 @@ public class Desafio4_Calculadora {
 			break;
 		
         }
-        while(opcao != 0);
 entrada.close();
        
 
