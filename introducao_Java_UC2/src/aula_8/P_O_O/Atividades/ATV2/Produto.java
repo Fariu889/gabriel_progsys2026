@@ -13,6 +13,7 @@ public class Produto {
 	}
 	
 	double calcularValorTotalEstoque() {
+		
 		return preco * estoque;
 	}
 	void adicionarEstoque(int quantidade) {
@@ -27,7 +28,7 @@ public class Produto {
 		}
 	}
 	void removerEstoque(int quantidade) {
-		if (quantidade > estoque) {
+		if (quantidade > estoque || estoque == 0) {
 			System.out.println("Estoque insuficiente");
 			
 		}

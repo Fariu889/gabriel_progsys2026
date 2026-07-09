@@ -15,6 +15,13 @@ public class TesteProduto {
 		double total = produto1.calcularValorTotalEstoque();
 		
 		System.out.printf("Valor total em estoque : R$ %.2f%n" , total);
+		
+		produto1.removerEstoque(60);
+		
+		total = produto1.calcularValorTotalEstoque();
+		
+		System.out.printf("Valor total em estoque : R$ %.2f%n" , total);
+		
 
 	}
 
