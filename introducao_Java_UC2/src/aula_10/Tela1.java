@@ -1,4 +1,4 @@
-package aula_10.WindowsBuilder;
+package aula_10;
 
 import java.awt.EventQueue;
 
