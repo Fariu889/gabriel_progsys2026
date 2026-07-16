@@ -49,8 +49,8 @@ public class Desafio2 extends JFrame {
 		setContentPane(contentPane);
 		contentPane.setLayout(null);
 		
-		JLabel Introducao = new JLabel("Desafio 1 --- NOME");
-		Introducao.setBounds(157, 10, 120, 17);
+		JLabel Introducao = new JLabel("Desafio 2 --- SENHA");
+		Introducao.setBounds(157, 10, 149, 17);
 		Introducao.setHorizontalAlignment(SwingConstants.CENTER);
 		Introducao.setFont(new Font("Times New Roman", Font.BOLD, 14));
 		contentPane.add(Introducao);
