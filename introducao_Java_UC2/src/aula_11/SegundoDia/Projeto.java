@@ -21,6 +21,7 @@ import javax.swing.JOptionPane;
 
 import java.awt.event.ActionListener;
 import java.awt.event.ActionEvent;
+import javax.swing.JScrollPane;
 
 public class Projeto extends JFrame {
 
@@ -93,7 +94,7 @@ public class Projeto extends JFrame {
 		
 		Resultado = new JTextArea();
 		Resultado.setEditable(false);
-		Resultado.setBounds(257, 64, 159, 120);
+		Resultado.setBounds(253, 64, 159, 120);
 		contentPane.add(Resultado);
 		
 		JButton btnEnviar = new JButton("Enviar");
@@ -141,7 +142,7 @@ public class Projeto extends JFrame {
 		btnSair.setBounds(315, 220, 100, 30);
 		contentPane.add(btnSair);
 		
-		JButton LimparTexto = new JButton("Limpar");
+		JButton LimparTexto = new JButton("Excluir");
 		LimparTexto.addActionListener(new ActionListener() {
 			public void actionPerformed(ActionEvent e) {int limpar = JOptionPane.showConfirmDialog(btnLimpar, 
 					"Deseja limpar?",
@@ -156,6 +157,10 @@ public class Projeto extends JFrame {
 		});
 		LimparTexto.setBounds(303, 189, 82, 20);
 		contentPane.add(LimparTexto);
+		
+		JScrollPane scrollPane = new JScrollPane();
+		scrollPane.setBounds(415, 0, 19, 250);
+		contentPane.add(scrollPane);
 		
 
 	}
