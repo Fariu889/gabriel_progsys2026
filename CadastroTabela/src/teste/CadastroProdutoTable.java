@@ -1,9 +1,10 @@
-package aula_11.Segundo;
+package teste;
 
 import java.awt.Color;
 import java.awt.EventQueue;
 import java.awt.Font;
 import java.awt.SystemColor;
+import java.awt.Window;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
@@ -16,6 +17,7 @@ import javax.swing.JScrollPane;
 import javax.swing.JTable;
 import javax.swing.JTextField;
 import javax.swing.SwingConstants;
+import javax.swing.SwingUtilities;
 import javax.swing.UIManager;
 import javax.swing.border.EmptyBorder;
 import javax.swing.table.DefaultTableModel;
@@ -103,6 +105,11 @@ public class CadastroProdutoTable extends JFrame {
 		contentPane.add(Quantidadetxt);
 		
 		JButton Excluir = new JButton("Excluir");
+		Excluir.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				excluirProduto();
+			}
+		});
 		Excluir.setBackground(UIManager.getColor("Button.background"));
 		Excluir.setForeground(UIManager.getColor("Button.darkShadow"));
 		Excluir.setFont(new Font("Tahoma", Font.BOLD, 11));
@@ -110,6 +117,12 @@ public class CadastroProdutoTable extends JFrame {
 		contentPane.add(Excluir);
 		
 		JButton Limpar = new JButton("Limpar");
+		Limpar.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				limparCampo();
+				
+			}
+		});
 		Limpar.setFont(new Font("Tahoma", Font.BOLD, 11));
 		Limpar.setForeground(UIManager.getColor("Button.darkShadow"));
 		Limpar.setBackground(UIManager.getColor("Button.background"));
@@ -130,6 +143,11 @@ public class CadastroProdutoTable extends JFrame {
 		contentPane.add(Adicionar);
 		
 		JButton Sair = new JButton("Sair");
+		Sair.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				sair();
+			}
+		});
 		Sair.setFont(new Font("Tahoma", Font.BOLD, 11));
 		Sair.setForeground(UIManager.getColor("Button.darkShadow"));
 		Sair.setBackground(UIManager.getColor("Button.background"));
@@ -231,6 +249,47 @@ public class CadastroProdutoTable extends JFrame {
 		TabelaProdutos.getColumnModel().getColumn(4).setPreferredWidth(100);
 		
 	}
-	public void limparCampo(){}
-	public void excluirProduto(){}
+	private void limparCampo(){
+		Produtotxt.setText("");
+		Valortxt.setText("");
+		Quantidadetxt.setText("");
+		Produtotxt.requestFocus();
+		
+	}
+	private void excluirProduto(){
+		int linhaSelecionada = TabelaProdutos.getSelectedRow();
+		
+		if (linhaSelecionada == -1) {
+			JOptionPane.showInternalMessageDialog(this,
+			"Selecione uma linha da tabela para excluir",
+			"ATENÇÃO",
+			JOptionPane.WARNING_MESSAGE);
+			return;
+		}
+		
+		int resposta = JOptionPane.showConfirmDialog(this, 
+				"Deseja realmente excluir a linha selecionada?", 
+				"Confirmar exclusão", 
+				JOptionPane.YES_NO_OPTION);
+		if (resposta == JOptionPane.YES_OPTION) {
+			modeloTabela.removeRow(linhaSelecionada);
+		}
+	}
+	private void sair() {
+		int resposta = JOptionPane.showConfirmDialog(this, 
+				"Deseja realmente sair?", 
+				"Confirmar saída", 
+				JOptionPane.YES_NO_OPTION);
+		Window janela = SwingUtilities.getWindowAncestor(this);
+		
+		if (resposta == JOptionPane.YES_OPTION){
+			System.exit(0);
+			
+		}
+		if(janela != null) {
+			janela.dispose();
+		}
+		
+	}
+
 }
